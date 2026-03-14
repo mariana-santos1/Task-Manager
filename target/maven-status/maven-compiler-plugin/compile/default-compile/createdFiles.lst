@@ -1,0 +1,5 @@
+com\mycompany\taskmanager\service\TarefaService.class
+com\mycompany\taskmanager\interfaces\Listavel.class
+com\mycompany\taskmanager\exceptions\NenhumaTarefaEncontradaException.class
+com\mycompany\taskmanager\model\Tarefa.class
+com\mycompany\taskmanager\main\TaskManager.class
